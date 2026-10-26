@@ -331,7 +331,7 @@ public class CalibrationManager : MonoBehaviour
 
         int secondsLeft = Mathf.CeilToInt(Mathf.Max(0f, explorationTimer));
         float displayPeak = Mathf.Max(0f, currentMaxMetric);
-        SetText(string.Format("{0}\nTime: {1}s | Max: {2:0.00} m", currentInstruction, secondsLeft, displayPeak));
+        SetText(string.Format("{0}\nTiempo restante: {1}s | Max: {2:0.00} m", currentInstruction, secondsLeft, displayPeak));
 
         if (explorationTimer <= 0f)
         {
@@ -363,7 +363,7 @@ public class CalibrationManager : MonoBehaviour
         ShowTargetSphere(false, Vector3.zero);
         phase = Phase.RecordedPause;
         countdownTimer = recordedPauseSeconds;
-        SetText(string.Format("{0}\nMax reached: {1:0.00} m", recordedText, Mathf.Max(0f, currentMaxMetric)));
+        SetText(string.Format("{0}\nMax alcanzado: {1:0.00} m", recordedText, Mathf.Max(0f, currentMaxMetric)));
     }
 
     private void UpdateRecordedPause()
@@ -412,17 +412,17 @@ public class CalibrationManager : MonoBehaviour
         profile.ComputeMedians();
         CalibrationProfileStore.Save(profile);
 
-        string summary = "[Calibration] COMPLETED ✔  (subject " + profile.subjectId + ")\n";
+        string summary = "[Calibration] COMPLETADO ✔  (sujeto " + profile.subjectId + ")\n";
         foreach (var d in profile.directions)
         {
             if (d.usedForPlacement)
-                summary += string.Format("{0}: tip reach {1:0.000} m  |  hand {2:0.000} m  (placement)\n",
+                summary += string.Format("{0}: Alcance de la punta {1:0.000} m  |  mano {2:0.000} m  (placement)\n",
                     d.direction, d.tipReachMagnitude, d.handReachMagnitude);
             else
-                summary += string.Format("{0}: head backward movement {1:0.000} m  (metric only)\n",
+                summary += string.Format("{0}: Movimiento hacia atrás de la cabeza {1:0.000} m  (solo métrica)\n",
                     d.direction, -d.headReachMedianLocal.z);
         }
-        summary += "Saved in: " + CalibrationProfileStore.FullPath();
+        summary += "Guardado en: " + CalibrationProfileStore.FullPath();
         Debug.Log(summary);
 
         SetText(finishedText);

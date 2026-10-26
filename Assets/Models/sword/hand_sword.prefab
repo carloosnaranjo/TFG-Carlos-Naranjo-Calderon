@@ -315,7 +315,6 @@ MonoBehaviour:
   playerHead: {fileID: 0}
   recoveryDistance: 0.4
   readySound: {fileID: 8300000, guid: fc5fea074c72b494b9d2f6b6a016a611, type: 3}
-  swordController: 2
   popSound: {fileID: 8300000, guid: 4f399a2997ea299459f68f9e25c61853, type: 3}
   isArmed: 1
   explosionPrefab: {fileID: 3096116294302426968, guid: 1676458a823e7bb42ac301b5a9c24ed2, type: 3}

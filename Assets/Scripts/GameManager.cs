@@ -227,11 +227,11 @@ public class GameManager : MonoBehaviour
         {
             if (success)
             {
-                gameInfoText.text = $"Goal reached!\nTime: {timeWhenGoalReached:F1}s\nScore: {currentScore}/{requiredScore}";
+                gameInfoText.text = $"¡Objetivo completado!\nTiempo: {timeWhenGoalReached:F1}s\nPuntos: {currentScore}/{requiredScore}";
             }
             else
             {
-                gameInfoText.text = $"Goal not reached.\nScore: {currentScore}/{requiredScore}";
+                gameInfoText.text = $"¡Objetivo no alcanzado!\nPuntos: {currentScore}/{requiredScore}";
             }
         }
         

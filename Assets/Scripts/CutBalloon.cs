@@ -39,7 +39,7 @@ public class CutBalloon : MonoBehaviour
                 float reloadDuration = (disarmTime > 0f) ? (Time.time - disarmTime) : 0f;
                 disarmTime = -1f;
 
-                ScoreManager.instance.ChangeState("Loaded", Color.green);
+                ScoreManager.instance.ChangeState("Lista", Color.green);
                 
                 if (audioSource != null && readySound != null)
                 {
@@ -73,7 +73,7 @@ public class CutBalloon : MonoBehaviour
             }
             Destroy(other.gameObject);
             ScoreManager.instance.AddPoint();
-            ScoreManager.instance.ChangeState("Unloaded", Color.red);
+            ScoreManager.instance.ChangeState("Descargada", Color.red);
             
             disarmTime = Time.time;
             isArmed = false;

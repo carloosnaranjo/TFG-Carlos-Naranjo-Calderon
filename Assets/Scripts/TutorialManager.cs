@@ -44,10 +44,10 @@ public class TutorialManager : MonoBehaviour
         tutorialCanvas.SetActive(true);
         ScoreManager.instance.ToggleStateDisplay(true);
 
-        tutorialText.text = "Welcome to the tutorial!";
+        tutorialText.text = "¡Bienvenido al tutorial!";
         yield return new WaitForSeconds(3f);
 
-        tutorialText.text = "A balloon will appear. Get ready!";
+        tutorialText.text = "Un globo aparecerá delante de tí. ¡No lo explotes aún!";
         yield return new WaitForSeconds(3f);
 
         Vector3 spawnPos = new Vector3(playerPosition.position.x, 0f, playerPosition.position.z + 1.2f);
@@ -58,18 +58,18 @@ public class TutorialManager : MonoBehaviour
 
         yield return new WaitForSeconds(2f);
 
-        tutorialText.text = "Pop the balloon!";
+        tutorialText.text = "¡Ahora explota el globo!";
 
         while (tutorialBalloon1 != null)
         {
             yield return null; 
         }
 
-        tutorialText.text = "Notice the 'Unloaded' text?\nYou must return to the defense position.";
+        tutorialText.text = "¿Has visto el texto 'Descargada'?\nDebes volver a la posición de guardia.";
         yield return new WaitForSeconds(5f);
 
         defenseHologram.SetActive(true);
-        tutorialText.text = "Bring the sword to the green hologram \non your chest to reload.";
+        tutorialText.text = "Acerca la espada al holograma verde\nen tu pecho para recargar.";
 
         while (!playerSword.isArmed)
         {
@@ -77,36 +77,36 @@ public class TutorialManager : MonoBehaviour
         }
 
         defenseHologram.SetActive(false);
-        tutorialText.text = "Great! The sword is 'Loaded' again.";
+        tutorialText.text = "¡Perfecto! La espada está 'Lista' de nuevo.";
         yield return new WaitForSeconds(4f);
 
-        tutorialText.text = "Let's try it one more time.";
+        tutorialText.text = "¡Vamos a intentarlo una vez más!";
         GameObject tutorialBalloon2 = Instantiate(balloonPrefab, spawnPos, Quaternion.identity);
         tutorialBalloon2.GetComponent<FloatingBalloon>().stopAtHeight = true;
         tutorialBalloon2.GetComponent<FloatingBalloon>().targetHeight = 0.6f;
         
         yield return new WaitForSeconds(4f);
-        tutorialText.text = "Pop it!";
+        tutorialText.text = "¡Explótalo!";
 
         while (tutorialBalloon2 != null) yield return null;
 
-        tutorialText.text = "Reload your sword again!";
+        tutorialText.text = "¡Recarga la espada de nuevo!";
         defenseHologram.SetActive(true);
 
         while (!playerSword.isArmed) yield return null;
         
         defenseHologram.SetActive(false);
 
-        tutorialText.text = "Awesome! Now practice for 10 seconds.";
+        tutorialText.text = "¡Genial! Ahora practica durante 10 segundos.";
         yield return new WaitForSeconds(4f);
         
-        tutorialText.text = "Practice mode!";
+        tutorialText.text = "¡Modo práctica!";
         ScoreManager.instance.ToggleScoreDisplay(true);
         mainSpawner.StartSpawning("balloons");
 
         yield return new WaitForSeconds(10f);
 
-        tutorialText.text = "Tutorial completed!";
+        tutorialText.text = "¡Tutorial completado!";
         yield return new WaitForSeconds(3f);
         mainSpawner.ReturnToMenu("balloons");
     }

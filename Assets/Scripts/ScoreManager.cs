@@ -10,7 +10,7 @@ public class ScoreManager : MonoBehaviour
     public TextMeshProUGUI Time_Text;
 
     private int score = 0;
-    private string scorePrefix = "Score: ";
+    private string scorePrefix = "Puntos: ";
 
     private int targetScore = 0;
     private Color originalScoreColor = Color.white;
@@ -122,10 +122,10 @@ public class ScoreManager : MonoBehaviour
     {
         score = 0;
         targetScore = 0;
-        scorePrefix = "Score: ";
+        scorePrefix = "Puntos: ";
         if (Score_Text != null) Score_Text.color = originalScoreColor;
         UpdateScore();
-        ChangeState("Loaded", Color.green);
+        ChangeState("Lista", Color.green);
         UpdateTimeDisplay(0f);
     }
 }

@@ -739,7 +739,7 @@ GameObject:
   - component: {fileID: 90041092}
   - component: {fileID: 90041091}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: InstructionsCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -753,16 +753,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 90041089}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -2}
   m_LocalScale: {x: 0.001, y: 0.001, z: 0.001}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1122313576}
-  m_Father: {fileID: 1933774120}
+  m_Father: {fileID: 587212845}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 1}
   m_SizeDelta: {x: 407, y: 671.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &90041091
@@ -2827,7 +2827,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Return to main menu
+  m_text: "Volver al men\xFA principal"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ff53359a6d1d0a1478db29ad86fc24ea, type: 2}
   m_sharedMaterial: {fileID: -2961436451978556213, guid: ff53359a6d1d0a1478db29ad86fc24ea, type: 2}
@@ -3192,7 +3192,7 @@ MonoBehaviour:
   arrowScale: 1
   arrowColor: {r: 1, g: 0.21706726, b: 0.10196078, a: 1}
   targetSpherePrefab: {fileID: 6707142060733660912, guid: cbc2dc8f242823a469cb3586c6bf0e65, type: 3}
-  targetForwardCentral: {x: 0, y: 1.25, z: 2.5}
+  targetForwardCentral: {x: 0, y: 1.5, z: 2.5}
   targetHighInside: {x: -1.5, y: 2.5, z: 0}
   targetHighOutside: {x: 1.5, y: 2.5, z: 0}
   targetLowInside: {x: -1.5, y: 0, z: 0}
@@ -3202,28 +3202,25 @@ MonoBehaviour:
   explorationDuration: 8
   recordedPauseSeconds: 1.5
   finishedPauseSeconds: 2.5
-  prepareText: 'Prepare: get into guard position'
-  guardText: Get into guard position and stay still
-  prepareExtensionText: Get ready to reach the yellow sphere!
-  returnToGuardText: Return to guard position
-  forwardText: Reach FORWARD to the YELLOW SPHERE as far as you can!
-  highInsideText: Reach HIGH and LEFT to the YELLOW SPHERE as far as you can!
-  highOutsideText: Reach HIGH and RIGHT to the YELLOW SPHERE as far as you can!
-  lowOutsideText: Reach LOW and RIGHT to the YELLOW SPHERE as far as you can!
-  lowInsideText: Reach LOW and LEFT to the YELLOW SPHERE as far as you can!
-  backText: Lean your TORSO BACKWARD as far as you can
-  recordedText: Recorded!
-  finishedText: Calibration completed
-  subjectText: 'SUBJECT: {0}
-
-
-    B = next subject
-
-    A = previous subject
-
-
-    TRIGGER
-    = confirm and start'
+  prepareText: "Prep\xE1rate: ponte en posici\xF3n de guardia"
+  guardText: "Ponte en posici\xF3n de guardia y no te muevas"
+  prepareExtensionText: Preparate para alcanzar la esfera amarilla!
+  returnToGuardText: "Vuelve a la posici\xF3n de guardia"
+  forwardText: "Intenta alcanzar la ESFERA AMARILLA que tienes EN LA DIRECCI\xD3N
+    DE LA FLECHA"
+  highInsideText: "Intenta alcanzar la ESFERA AMARILLA que tienes EN LA DIRECCI\xD3N
+    DE LA FLECHA"
+  highOutsideText: "Intenta alcanzar la ESFERA AMARILLA que tienes EN LA DIRECCI\xD3N
+    DE LA FLECHA"
+  lowOutsideText: "Intenta alcanzar la ESFERA AMARILLA que tienes EN LA DIRECCI\xD3N
+    DE LA FLECHA"
+  lowInsideText: "Intenta alcanzar la ESFERA AMARILLA que tienes EN LA DIRECCI\xD3N
+    DE LA FLECHA"
+  backText: "\xC9chate HACIA ATR\xC1S lo m\xE1s que puedas"
+  recordedText: "Registrado. \xA1Muy bien!"
+  finishedText: "Calibraci\xF3n completada"
+  subjectText: "SUJETO: {0}\n\nB / Y = siguiente sujeto\nA / X = anterior sujeto\n\nGATILLO
+    = Comenzar calibraci\xF3n"
   subjectId: S01
   showSubjectInText: 1
   holdRadius: 0.02
@@ -3660,13 +3657,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 513238719}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.20791169, z: 0, w: 0.9781476}
-  m_LocalPosition: {x: 0.77, y: 0.55, z: 1}
+  m_LocalRotation: {x: -0, y: 0.20791169, z: -0, w: 0.9781476}
+  m_LocalPosition: {x: 0.78804, y: 0.54, z: -3.86131}
   m_LocalScale: {x: 0.29999998, y: 0.29999998, z: 0.07}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1399922092}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 587212845}
   m_LocalEulerAnglesHint: {x: 0, y: 24, z: 0}
 --- !u!114 &513238725
 MonoBehaviour:
@@ -4526,6 +4523,39 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &587212844
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 587212845}
+  m_Layer: 0
+  m_Name: --- UI ---
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &587212845
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 587212844}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.01804, y: 0.01, z: 4.86131}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 90041090}
+  - {fileID: 513238724}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &602401305
 GameObject:
   m_ObjectHideFlags: 0
@@ -9104,7 +9134,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -366.52985, y: 0, z: -392.14172, w: 0}
+  m_margin: {x: -610.3967, y: 0, z: -606.10156, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -15353,8 +15383,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 90041090}
+  m_Children: []
   m_Father: {fileID: 1568996252}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!20 &1933774121
@@ -16717,5 +16746,5 @@ SceneRoots:
   - {fileID: 103310346}
   - {fileID: 55063790}
   - {fileID: 1303797469}
-  - {fileID: 513238724}
   - {fileID: 1748028226}
+  - {fileID: 587212845}

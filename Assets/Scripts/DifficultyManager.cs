@@ -71,7 +71,7 @@ public class DifficultyManager : MonoBehaviour
                 {
                     level = savedDifficulties[display.gameMode];
                 }
-                display.displayText.text = $"Current difficulty: {level}";
+                display.displayText.text = $"Dificultad seleccionada: {level}";
             }
         }
     }
