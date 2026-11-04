@@ -25,6 +25,12 @@ public class CutBalloon : MonoBehaviour
             if (g != null) playerHead = g.transform;
             else if (Camera.main != null) playerHead = Camera.main.transform;
         }
+
+        CalibrationProfile profile = CalibrationProfileStore.Load();
+        if (profile != null && profile.guardHandDistance > 0f)
+        {
+            recoveryDistance = profile.guardHandDistance;
+        }
     }
 
     void Update()

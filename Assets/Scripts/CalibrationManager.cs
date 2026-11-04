@@ -444,6 +444,7 @@ public class CalibrationManager : MonoBehaviour
         profile.referenceHeadPosition = head.position;
         profile.referenceHandPosition = hand.position;
         profile.referenceTipPosition = swordTip.position;
+        profile.guardHandDistance = Vector3.Distance(hand.position, head.position);
 
         Vector3 fwd = head.forward;
         fwd.y = 0f;
